@@ -1,0 +1,168 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .header-line { stroke: #21262d; stroke-width: 1; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+      .title { fill: #8b949e; font-size: 13px; }
+      .cat-art {
+        fill: #39d353;
+        font-size: 13px;
+        white-space: pre;
+        filter: url(#glow);
+        animation: catPulse 3.5s ease-in-out infinite;
+      }
+      .scanline {
+        fill: rgba(57, 211, 83, 0.14);
+        animation: scan 4s linear infinite;
+      }
+      .user-head { fill: #39d353; font-size: 15px; font-weight: 700; }
+      .sep { fill: #484f58; font-size: 12px; }
+      .key { fill: #58a6ff; font-size: 12.5px; font-weight: 700; }
+      .val { fill: #c9d1d9; font-size: 12.5px; }
+      .prompt-top { fill: #39d353; font-size: 13px; }
+      .prompt-sym { fill: #58a6ff; font-size: 13px; font-weight: 700; }
+      .typed { fill: #e6edf3; font-size: 13px; }
+      .cursor {
+        fill: #39d353;
+        animation: blink 0.8s steps(1) infinite;
+      }
+      .phrase { opacity: 0; }
+      .p1 { animation: showP1 12s infinite; }
+      .p2 { animation: showP2 12s infinite; }
+      .p3 { animation: showP3 12s infinite; }
+
+      .clip-type {
+        animation: typing 4s steps(24, end) infinite;
+      }
+
+      @keyframes catPulse {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 1; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(0px); opacity: 0; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateY(240px); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes typing {
+        0% { width: 0px; }
+        35% { width: 250px; }
+        75% { width: 250px; }
+        92%, 100% { width: 0px; }
+      }
+      @keyframes showP1 {
+        0%, 32% { opacity: 1; }
+        33.3%, 100% { opacity: 0; }
+      }
+      @keyframes showP2 {
+        0%, 33.2% { opacity: 0; }
+        33.3%, 65.5% { opacity: 1; }
+        66.6%, 100% { opacity: 0; }
+      }
+      @keyframes showP3 {
+        0%, 66.5% { opacity: 0; }
+        66.6%, 99% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+    </style>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="catClip">
+      <rect x="20" y="50" width="330" height="240" />
+    </clipPath>
+
+    <clipPath id="typeClip">
+      <rect class="clip-type" x="72" y="310" width="0" height="26" />
+    </clipPath>
+  </defs>
+
+  
+  <rect class="bg" x="1" y="1" width="858" height="358" rx="10" />
+  <circle cx="24" cy="22" r="5.5" fill="#ff5f56" />
+  <circle cx="42" cy="22" r="5.5" fill="#ffbd2e" />
+  <circle cx="60" cy="22" r="5.5" fill="#27c93f" />
+  <text class="mono title" x="80" y="26">swatnix/README.md</text>
+  <line class="header-line" x1="1" y1="40" x2="859" y2="40" />
+
+  
+  <g clip-path="url(#catClip)">
+    <rect class="scanline" x="20" y="50" width="330" height="10" />
+  </g>
+
+  
+  <g class="mono cat-art" transform="translate(36, 70)">
+    <text y="0">      /\           /\</text>
+    <text y="14">     /::\         /::\</text>
+    <text y="28">    /::::\_______/::::\</text>
+    <text y="42">   /::::::@@@@@@@::::::\</text>
+    <text y="56">  /::::@@@       @@@::::\</text>
+    <text y="70">  |:::@@   *   *   @@:::|</text>
+    <text y="84">  |:::@@           @@:::|</text>
+    <text y="98">  |::::@@@   ^   @@@::::|</text>
+    <text y="112">  \::::::@@@---@@@::::::/</text>
+    <text y="126">   \:::::@@@@@@@@@:::::/</text>
+    <text y="140">     \:::@@@@@@@@@:::/</text>
+    <text y="154">    /::::@@@@@@@@@::::\</text>
+    <text y="168">   /:::::@@@@@@@@@:::::\</text>
+    <text y="182">  |::::::@@@@@@@@@::::::|   __</text>
+    <text y="196">  |:::::@@@@@@@@@@@:::::|  /::|</text>
+    <text y="210">  |:::::@@@|@@@|@@@:::::| /::/</text>
+    <text y="224">  |:::::@@@|@@@|@@@:::::|/::/</text>
+    <text y="238">  (_____|__|___|__|_____)__/</text>
+  </g>
+
+  
+  <g class="mono" transform="translate(390, 74)">
+    <text class="user-head" y="0">swatnix@github</text>
+    <text class="sep" y="16">──────────────────────────────</text>
+
+    <text y="38"><tspan class="key">Role:</tspan><tspan class="val"> Security &amp; Web Developer</tspan></text>
+    <text y="58"><tspan class="key">Focus:</tspan><tspan class="val"> Pentesting, DDoS analysis, Web</tspan></text>
+    <text y="78"><tspan class="key">Stack.lang:</tspan><tspan class="val"> python, js, rust</tspan></text>
+    <text y="98"><tspan class="key">Stack.web:</tspan><tspan class="val"> html5, css3, javascript</tspan></text>
+    <text y="118"><tspan class="key">Environment:</tspan><tspan class="val"> linux, git</tspan></text>
+    <text y="138"><tspan class="key">Interests:</tspan><tspan class="val"> offensive security</tspan></text>
+    <text y="158"><tspan class="key">Location:</tspan><tspan class="val"> Netherlands</tspan></text>
+    <text y="178"><tspan class="key">GitHub:</tspan><tspan class="val"> github.com/swatnix</tspan></text>
+
+    
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="16" height="16" rx="2" fill="#21262d" />
+      <rect x="22" y="0" width="16" height="16" rx="2" fill="#ff7b72" />
+      <rect x="44" y="0" width="16" height="16" rx="2" fill="#3fb950" />
+      <rect x="66" y="0" width="16" height="16" rx="2" fill="#d29922" />
+      <rect x="88" y="0" width="16" height="16" rx="2" fill="#58a6ff" />
+      <rect x="110" y="0" width="16" height="16" rx="2" fill="#bc8cff" />
+      <rect x="132" y="0" width="16" height="16" rx="2" fill="#39c5cf" />
+      <rect x="154" y="0" width="16" height="16" rx="2" fill="#e6edf3" />
+    </g>
+  </g>
+
+  
+  <g class="mono">
+    <text class="prompt-top" x="30" y="308">┌──(swatnix@github)-[~]</text>
+    <text class="prompt-sym" x="30" y="328">└─$</text>
+
+    <g clip-path="url(#typeClip)">
+      <text class="typed phrase p1" x="72" y="328">Pentesting &amp; Security</text>
+      <text class="typed phrase p2" x="72" y="328">Web Developer</text>
+      <text class="typed phrase p3" x="72" y="328">Rust &amp; Python Enthusiast</text>
+    </g>
+
+    <rect class="cursor" x="72" y="316" width="8" height="14" />
+  </g>
+  </svg>
